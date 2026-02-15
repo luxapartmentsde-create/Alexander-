@@ -3,28 +3,40 @@
 ## Repository Overview
 
 **Repository:** `luxapartmentsde-create/Alexander-`
-**Status:** Newly initialized repository - project setup in progress.
+**Status:** Chat-App for 5 users - PWA with React + Node.js/Socket.io
 
 This document serves as the primary reference for AI assistants working with this codebase. It should be updated as the project evolves.
 
 ## Current State
 
-This repository is in its initial setup phase with no source code, configuration, or documentation yet established. As the project develops, this file should be updated to reflect:
+A real-time chat application for 5 predefined users, built as a Progressive Web App (PWA) installable on mobile devices.
 
-- The chosen language(s) and framework(s)
-- Project architecture and directory layout
-- Build and test workflows
-- Coding conventions and standards
+- **Frontend:** React 18, Socket.io-client, CSS (mobile-first)
+- **Backend:** Node.js, Express, Socket.io
+- **App Type:** PWA (installable on iOS/Android)
 
 ## Directory Structure
 
 ```
 Alexander-/
-├── CLAUDE.md          # This file - AI assistant guide
-└── .git/              # Git repository metadata
+├── CLAUDE.md              # AI assistant guide
+├── .gitignore             # Git ignore rules
+├── package.json           # Root package (server dependencies)
+├── server/
+│   └── index.js           # Express + Socket.io server
+└── client/
+    ├── package.json       # React app dependencies
+    ├── public/
+    │   ├── index.html     # HTML entry point
+    │   ├── manifest.json  # PWA manifest
+    │   ├── sw.js          # Service Worker
+    │   ├── icon-192.png   # App icon
+    │   └── icon-512.png   # App icon large
+    └── src/
+        ├── index.js       # React entry point
+        ├── App.js         # Main chat component
+        └── App.css        # Mobile-first styles
 ```
-
-> **Note:** Update this section as the project structure grows.
 
 ## Development Workflow
 
@@ -48,18 +60,22 @@ Alexander-/
 
 ## Code Conventions
 
-> **To be established.** Update this section when the project adopts specific:
-> - Programming language(s) and style guides
-> - Linting and formatting tools (e.g., ESLint, Prettier, Black, rustfmt)
-> - Naming conventions (files, variables, functions, classes)
-> - Import/module organization rules
+- **Language:** JavaScript (ES6+), JSX for React components
+- **Styling:** Plain CSS, mobile-first, dark theme
+- **Naming:** camelCase for variables/functions, PascalCase for components
 
-## Build and Test
+## Build and Run
 
-> **To be established.** Update this section with:
-> - Build commands and toolchain
-> - Test framework and how to run tests
-> - CI/CD pipeline details
+```bash
+# Install all dependencies
+npm run install:all
+
+# Start server (Port 3001)
+npm start
+
+# Build client for production
+npm run build
+```
 
 ## Key Principles for AI Assistants
 
